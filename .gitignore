@@ -1,0 +1,21 @@
+# General OS/IDE files
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Node.js
+# Ignore the node_modules folder inside the node project
+/node/node_modules/
+/node/npm-debug.log
+
+# Python
+# Ignore the Python cache and virtual environments
+/python/__pycache__/
+/python/*.pyc
+/python/.venv/
+
+# Java (Maven)
+# [cite_start]Ignore the build output directory and .jar files [cite: 1]
+/java/target/
+/java/*.jar
