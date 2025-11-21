@@ -19,3 +19,6 @@
 # [cite_start]Ignore the build output directory and .jar files [cite: 1]
 /java/target/
 /java/*.jar
+
+# Security: Never push the environment variables file
+.env

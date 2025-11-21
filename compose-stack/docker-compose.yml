@@ -1,5 +1,4 @@
 version: '3.8'
-
 services:
   # 1. Python Service
   python:
@@ -13,24 +12,21 @@ services:
       - DATABASE_URL=${DATABASE_URL}
     depends_on:
       - db
-
-  # 2. Node Service
+# 2. Node Service
   node:
     build: ./node
     ports:
       - "3000:3000"
     networks:
       - app-network
-
-  # 3. Java Service
+# 3. Java Service
   java:
     build: ./java
     ports:
       - "8080:8080"
     networks:
       - app-network
-
-  # 4. Database Service
+# 4. Database Service
   db:
     image: postgres:16-alpine
     environment:
